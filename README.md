@@ -21,12 +21,14 @@
 帰り道を探すか、店を構えて根を下ろすか、騎士になるか、魔王を討つか、それとも魔王の側につくか。  
 どう生きるかは、あなたが決めていい。
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/22489e03-1968-4672-8dac-1c0f78d319cd" width="210" alt="cover_game" />
-  <img src="https://github.com/user-attachments/assets/7b57682e-1440-4fa1-8208-a485d87b5f6d" width="210" alt="map_ui_zoom" />
-  <img src="https://github.com/user-attachments/assets/ae4d23b5-edf2-4afe-9550-9c0859976010" width="210" alt="shot2" />
-  <img src="https://github.com/user-attachments/assets/35300745-56c2-4d1a-b005-9d5854c45d4e" width="210" alt="08_mobile" />
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/22489e03-1968-4672-8dac-1c0f78d319cd" width="200" alt="cover_game" /></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/7b57682e-1440-4fa1-8208-a485d87b5f6d" width="200" alt="map_ui_zoom" /></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/ae4d23b5-edf2-4afe-9550-9c0859976010" width="200" alt="shot2" /></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/35300745-56c2-4d1a-b005-9d5854c45d4e" width="200" alt="08_mobile" /></td>
+  </tr>
+</table>
 
 ### 主な特徴
 * **時間が流れる大陸マップ**：国々の軍勢や魔物も同じ時間の中で動く
