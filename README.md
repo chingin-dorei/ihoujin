@@ -21,6 +21,11 @@
 帰り道を探すか、店を構えて根を下ろすか、騎士になるか、魔王を討つか、それとも魔王の側につくか。  
 どう生きるかは、あなたが決めていい。
 
+<img width="1152" height="912" alt="cover_game" src="https://github.com/user-attachments/assets/22489e03-1968-4672-8dac-1c0f78d319cd" />
+<img width="1600" height="900" alt="map_ui_zoom" src="https://github.com/user-attachments/assets/7b57682e-1440-4fa1-8208-a485d87b5f6d" />
+<img width="1600" height="900" alt="shot2" src="https://github.com/user-attachments/assets/ae4d23b5-edf2-4afe-9550-9c0859976010" />
+<img width="1080" height="924" alt="08_mobile" src="https://github.com/user-attachments/assets/35300745-56c2-4d1a-b005-9d5854c45d4e" />
+
 ### 主な特徴
 * **時間が流れる大陸マップ**：国々の軍勢や魔物も同じ時間の中で動く
 * **鞄（バックパック）ビルド**：品物の置き場所を工夫し、隣り合わせの効果や合成で強化する
