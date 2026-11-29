@@ -1,7 +1,7 @@
 {
  "code": "en",
  "name": "English (file)",
- "version": "0.9.11",
+ "version": "1.0.0",
  "fixes": [
   [
    "\\bYou's\\b",
@@ -181,6 +181,10 @@
    "翻訳ファイルとして読めなかった。": "Could not read that as a translation file.",
    "「{0}」を読み込んだ（{1}語）。": "Loaded \"{0}\" ({1} entries).",
    "言語": "Language",
+   "🏠 タイトルに戻る": "🏠 Back to title",
+   "ここまでの旅を保存して、表題の画面に戻る": "Save your journey so far and return to the title screen",
+   "地図の上で使える（戦闘や出来事の途中・拠点の中では使えない）": "Available on the map (not during battles, events, or inside a location)",
+   "タイトルに戻りますか？ ここまでの旅は保存され、「続きから」で再開できます。": "Return to the title? Your journey so far will be saved, and you can resume it with \"Continue\".",
    "文字の大きさ": "Text size",
    "小": "S",
    "中": "M",
@@ -354,6 +358,8 @@
    "（ドラッグでも動かせる）": " (you can also drag it)",
    "🎒 自分の鞄へ": "🎒 To my bag",
    "🤝 {0}へ": "🤝 To {0}",
+   "🎒 サブバッグへ": "🎒 To sub-bag",
+   "⬇ 足元に置く": "⬇ Put on the ground",
    "⚠ もう一度押すと開ける（依頼元の国の評判-2）": "⚠ Press again to open (reputation -2 with the client nation)",
    "📦 包みを開ける（横領）": "📦 Open the parcel (embezzle)",
    "🍴 食べる": "🍴 Eat",
@@ -365,8 +371,7 @@
    "↩ 重ねた品を取り出す": "↩ Take out stacked items",
    "⟳ 回転": "⟳ Rotate",
    "その向きでは収まらない。ドラッグ中にRキーで回して置き直そう。": "It does not fit that way. Press R while dragging to rotate and place it again.",
-   "🎒 サブバッグへ": "🎒 To sub-bag",
-   "⬇ 足元に置く": "⬇ Put on the ground",
+   "📥 鞄に入れる": "📥 Put in bag",
    "🤝 {0}に渡す": "🤝 Give to {0}",
    "💰 売る（{0}G）": "💰 Sell ({0}G)",
    "{0}を{1}Gで売った。": "Sold {0} for {1}G.",
