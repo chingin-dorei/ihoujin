@@ -20,12 +20,19 @@
 帰り道を探すか、店を構えて根を下ろすか、騎士になるか、魔王を討つか、それとも魔王の側につくか。  
 どう生きるかは、あなたが決めていい。
 
+<p align="center"><img src="readme/cover.png" width="720" alt="異邦人はどう生きるか？"></p>
+
 <table>
   <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/22489e03-1968-4672-8dac-1c0f78d319cd" width="200" alt="cover_game" /></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/7b57682e-1440-4fa1-8208-a485d87b5f6d" width="200" alt="map_ui_zoom" /></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/ae4d23b5-edf2-4afe-9550-9c0859976010" width="200" alt="shot2" /></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/35300745-56c2-4d1a-b005-9d5854c45d4e" width="200" alt="08_mobile" /></td>
+    <td align="center" width="50%"><img src="readme/town.png" alt="町と鞄"><br>町と鞄：時間が流れる大陸を歩き、店・酒場・依頼で旅を整える</td>
+    <td align="center" width="50%"><img src="readme/battle.png" alt="自動戦闘"><br>自動戦闘：勝てるかどうかは鞄の中身しだい</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="readme/map.png" alt="大陸の地図"><br>大陸の地図：国々の軍勢や魔物も同じ時間の中で動く</td>
+    <td align="center"><img src="readme/ending.png" alt="結末"><br>結末：迎えた結末を画像にして投稿できる</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="readme/mobile.png" width="260" alt="スマホ"><br>スマホでも遊べる（縦向き・横向き）</td>
   </tr>
 </table>
 
