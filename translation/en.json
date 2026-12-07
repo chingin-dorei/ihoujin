@@ -1,7 +1,7 @@
 {
  "code": "en",
  "name": "English (file)",
- "version": "1.0.0",
+ "version": "1.0.1",
  "fixes": [
   [
    "\\bYou's\\b",
@@ -314,6 +314,9 @@
    "日数": "Days",
    "討伐": "Kills",
    "仲間": "Party",
+   "✨ すべての記録を集めた！秘密のおまけページが解放された。": "✨ You have completed every record! A secret bonus page is unlocked.",
+   "itch.io のDLページ：": "itch.io download page: ",
+   "リンクからそのまま開けます（パスワード入力不要）。": "The link opens it directly (no password needed).",
    "人物図鑑（{0}/{1}）": "Characters ({0}/{1})",
    "まだ出会っていない": "Not met yet",
    "クリックで姿を切り替える": "Click to switch forms",
