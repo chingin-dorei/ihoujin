@@ -1,7 +1,7 @@
 {
  "code": "xx",
  "name": "Language name",
- "version": "1.0.1",
+ "version": "1.0.2",
  "strings": {
   "画面の部品": {
    "攻撃 {0}〜{1} ／ {2}": "",
