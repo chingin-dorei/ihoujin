@@ -32,7 +32,11 @@
     <td align="center"><img src="readme/ending.png" alt="結末"><br>結末：迎えた結末を画像にして投稿できる</td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><img src="readme/mobile.png" width="260" alt="スマホ"><br>スマホでも遊べる（縦向き・横向き）</td>
+    <td align="center"><img src="readme/fuse.png" alt="合成"><br>合成：鞄の中で品物を重ねて、新しい品を作る</td>
+    <td align="center"><img src="readme/records.png" alt="旅の記録"><br>旅の記録：迎えた結末・出会った人物・合成レシピが残る</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="readme/mobile.png" width="540" alt="スマホ"><br>スマホでも遊べる（左：地図と物語、右：鞄と仲間。横向きにも対応）</td>
   </tr>
 </table>
 
